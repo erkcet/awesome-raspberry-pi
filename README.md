@@ -93,6 +93,7 @@ The [Raspberry Pi](https://www.raspberrypi.com) is a series of small single-boar
 - [Lidarr](https://lidarr.audio/) - Music collection manager.
 - [Readarr](https://readarr.com/) - Book and audiobook collection manager.
 - [Bazarr](https://bazarr.media/) - Subtitle manager for Sonarr and Radarr.
+- [Bazarr+](https://github.com/LavX/bazarr) - Self-hosted subtitle search, synchronization and translation, with an ARM64 Docker image for 64-bit Linux media stacks.
 - [Overseerr](https://overseerr.dev/) - Request management front-end for Plex/Jellyfin/Emby.
 - [qBittorrent](https://github.com/qbittorrent/qBittorrent) - BitTorrent client used in many Pi media stacks.
 - [Jackett](https://github.com/Jackett/Jackett) - Legacy indexer proxy still used in some setups.
